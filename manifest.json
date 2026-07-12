@@ -1,0 +1,30 @@
+{
+  "id": "dev-ops-infrastructure",
+  "title": "Dev Ops Infrastructure App",
+  "industry": "AI/ML Platforms & Dev Tools",
+  "industryId": "ai-ml-platforms-dev-tools",
+  "specialization": "Dev Ops Infrastructure",
+  "sourcePlatformGroup": "developer-productivity-platform",
+  "sources": [
+    "AIDevOpsInfrastructure",
+    "AIKnowledgeBaseWikiGenerator",
+    "aIDocumentationAssistant",
+    "integrator"
+  ],
+  "featureCount": 173,
+  "candidateFeatureCount": 276,
+  "eliminatedSimilarFeatures": 103,
+  "evidenceCount": 462,
+  "aiPageCount": 0,
+  "sourceAIPageCount": 0,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 0,
+    "seededTables": 0,
+    "seededRows": 0
+  },
+  "visibleFeatureCount": 121,
+  "featureVisibilityMode": "source-backed-fallback"
+}
