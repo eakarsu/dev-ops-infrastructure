@@ -11,10 +11,10 @@
     "aIDocumentationAssistant",
     "integrator"
   ],
-  "featureCount": 173,
-  "candidateFeatureCount": 276,
-  "eliminatedSimilarFeatures": 103,
-  "evidenceCount": 462,
+  "featureCount": 145,
+  "candidateFeatureCount": 250,
+  "eliminatedSimilarFeatures": 105,
+  "evidenceCount": 438,
   "aiPageCount": 0,
   "sourceAIPageCount": 0,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
@@ -25,6 +25,6 @@
     "seededTables": 0,
     "seededRows": 0
   },
-  "visibleFeatureCount": 121,
+  "visibleFeatureCount": 105,
   "featureVisibilityMode": "source-backed-fallback"
 }

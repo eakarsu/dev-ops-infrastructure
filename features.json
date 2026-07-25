@@ -182,83 +182,6 @@
     ]
   },
   {
-    "name": "API Docs",
-    "canonicalKey": "api docs",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/ai/api-docs"
-    ],
-    "sourceProjects": [
-      "AIKnowledgeBaseWikiGenerator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:185",
-        "route": "/ai/api-docs",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:187",
-        "route": "/ai/api-docs",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "API Documentation",
-    "canonicalKey": "api documentation",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/APIDocumentation",
-      "/ai-features/api-documentation",
-      "ai-features/api-documentation"
-    ],
-    "sourceProjects": [
-      "AIKnowledgeBaseWikiGenerator",
-      "pdfgenius"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure",
-      "ai-ml-platforms-dev-tools/pdfgenius-merged"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "pdfgenius",
-        "path": "src/pages/APIDocumentation/index.js",
-        "route": "/APIDocumentation",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "frontend/src/App.js:99",
-        "route": "ai-features/api-documentation",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "frontend/src/pages/AIFeatures.js:22",
-        "route": "/ai-features/api-documentation",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
     "name": "Amendments",
     "canonicalKey": "amendment",
     "aliases": [],
@@ -280,32 +203,6 @@
         "sourceProject": "aIDocumentationAssistant",
         "path": "src/pages/api/notes/[id]/amendments.ts",
         "route": "/api/notes/[id]/amendments",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Analyze Error",
-    "canonicalKey": "analyze error",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/analyze-error"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/ai.js:84",
-        "route": "/analyze-error",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -344,7 +241,43 @@
       "api"
     ],
     "routes": [
+      "/:chatbotId/answer",
       "/ai/answer"
+    ],
+    "sourceProjects": [
+      "AIChatbotBuilder",
+      "AIKnowledgeBaseWikiGenerator"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter",
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIChatbotBuilder",
+        "path": "backend/routes/governedAnswers.js:9",
+        "route": "/:chatbotId/answer",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:175",
+        "route": "/ai/answer",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      }
+    ]
+  },
+  {
+    "name": "API Docs",
+    "canonicalKey": "api docs",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/ai/api-docs"
     ],
     "sourceProjects": [
       "AIKnowledgeBaseWikiGenerator"
@@ -356,8 +289,49 @@
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:166",
-        "route": "/ai/answer",
+        "path": "backend/src/routes/index.js:194",
+        "route": "/ai/api-docs",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:196",
+        "route": "/ai/api-docs",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      }
+    ]
+  },
+  {
+    "name": "API Documentation",
+    "canonicalKey": "api documentation",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/ai-features/api-documentation",
+      "ai-features/api-documentation"
+    ],
+    "sourceProjects": [
+      "AIKnowledgeBaseWikiGenerator"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/App.js:99",
+        "route": "ai-features/api-documentation",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/AIFeatures.js:22",
+        "route": "/ai-features/api-documentation",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -409,15 +383,15 @@
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:152",
-        "route": "/smart-suggestions/auto-generate/:articleId",
+        "path": "backend/src/routes/index.js:103",
+        "route": "/bookmarks/:articleId",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:94",
-        "route": "/bookmarks/:articleId",
+        "path": "backend/src/routes/index.js:161",
+        "route": "/smart-suggestions/auto-generate/:articleId",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -510,14 +484,14 @@
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:178",
+        "path": "backend/src/routes/index.js:187",
         "route": "/ai/article-suggestions",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:180",
+        "path": "backend/src/routes/index.js:189",
         "route": "/ai/article-suggestions",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
@@ -582,14 +556,14 @@
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:44",
+        "path": "backend/src/routes/index.js:53",
         "route": "/articles",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:46",
+        "path": "backend/src/routes/index.js:55",
         "route": "/articles",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
@@ -668,32 +642,6 @@
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
         "path": "frontend/src/pages/FeatureShowcase.js:79",
         "route": "/articles",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Assess",
-    "canonicalKey": "assess",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/assess"
-    ],
-    "sourceProjects": [
-      "AIKnowledgeBaseWikiGenerator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/article-ownership-drift.js:14",
-        "route": "/assess",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -807,7 +755,6 @@
       "AIRAGPlatform",
       "AISyntheticDataGenerator",
       "aIDocumentationAssistant",
-      "dynamic-software-interfaces",
       "software-for-agents"
     ],
     "consolidatedFromApps": [
@@ -828,58 +775,16 @@
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
       },
       {
-        "kind": "page",
-        "sourceProject": "AIAppointmentSchedulerwithNLP",
-        "path": "frontend/src/App.jsx:70",
-        "route": "/categories",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAppointmentSchedulerwithNLP",
-        "path": "frontend/src/components/Layout.jsx:10",
-        "route": "/categories",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAppointmentSchedulerwithNLP",
-        "path": "frontend/src/pages/Categories.jsx",
-        "route": "/Categories",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAppointmentSchedulerwithNLP",
-        "path": "frontend/src/pages/Dashboard.jsx:10",
-        "route": "/categories",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "dynamic-software-interfaces",
-        "path": "backend/routes/intent_graph.js:134",
-        "route": "/categories",
-        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "software-for-agents",
-        "path": "backend/routes/mcp-registry.js:123",
-        "route": "/categories",
-        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
-      },
-      {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:54",
+        "path": "backend/src/routes/index.js:63",
         "route": "/categories",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:56",
+        "path": "backend/src/routes/index.js:65",
         "route": "/categories",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
@@ -968,6 +873,41 @@
         "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
       },
       {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/App.jsx:70",
+        "route": "/categories",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/components/Layout.jsx:10",
+        "route": "/categories",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/Categories.jsx",
+        "route": "/Categories",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/Dashboard.jsx:10",
+        "route": "/categories",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "software-for-agents",
+        "path": "backend/routes/mcp-registry.js:123",
+        "route": "/categories",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+      },
+      {
         "kind": "api",
         "sourceProject": "AIDeepfakeDetectionPlatform",
         "path": "backend/src/routes/tsFeat_policyEngine.js:78",
@@ -1026,32 +966,6 @@
     ]
   },
   {
-    "name": "Cf AI Generated Documentation Per Integration Auto",
-    "canonicalKey": "ai auto cf documentation generated integration per",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/CfAiGeneratedDocumentationPerIntegrationAuto"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/CfAiGeneratedDocumentationPerIntegrationAuto.jsx",
-        "route": "/CfAiGeneratedDocumentationPerIntegrationAuto",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
     "name": "Cf Anomaly Detection",
     "canonicalKey": "anomaly cf detection",
     "aliases": [],
@@ -1073,32 +987,6 @@
         "sourceProject": "AIDevOpsInfrastructure",
         "path": "client/src/pages/CfAnomalyDetection.js",
         "route": "/CfAnomalyDetection",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Cf Connector Marketplace With Reviews And Reproducible",
-    "canonicalKey": "and cf connector marketplace reproducible reviews with",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/CfConnectorMarketplaceWithReviewsAndReproducible"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/CfConnectorMarketplaceWithReviewsAndReproducible.jsx",
-        "route": "/CfConnectorMarketplaceWithReviewsAndReproducible",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -1156,58 +1044,6 @@
     ]
   },
   {
-    "name": "Cf Pii Detection Masking AI Applied To",
-    "canonicalKey": "ai applied cf detection masking pii to",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/CfPiiDetectionMaskingAiAppliedTo"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/CfPiiDetectionMaskingAiAppliedTo.jsx",
-        "route": "/CfPiiDetectionMaskingAiAppliedTo",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Cf Pre Built Connector Library And Sdk",
-    "canonicalKey": "and built cf connector library pre sdk",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/CfPreBuiltConnectorLibraryAndSdk"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/CfPreBuiltConnectorLibraryAndSdk.jsx",
-        "route": "/CfPreBuiltConnectorLibraryAndSdk",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
     "name": "Cf Predictive Infrastructure Scaling",
     "canonicalKey": "cf infrastructure predictive scaling",
     "aliases": [],
@@ -1229,32 +1065,6 @@
         "sourceProject": "AIDevOpsInfrastructure",
         "path": "client/src/pages/CfPredictiveInfrastructureScaling.js",
         "route": "/CfPredictiveInfrastructureScaling",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Cf Replay And Fix Agent For Failed",
-    "canonicalKey": "agent and cf failed fix for replay",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/CfReplayAndFixAgentForFailed"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/CfReplayAndFixAgentForFailed.jsx",
-        "route": "/CfReplayAndFixAgentForFailed",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -1286,36 +1096,10 @@
     ]
   },
   {
-    "name": "Cf Visual Drag Drop Workflow Builder Backed",
-    "canonicalKey": "backed builder cf drag drop visual workflow",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/CfVisualDragDropWorkflowBuilderBacked"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/CfVisualDragDropWorkflowBuilderBacked.jsx",
-        "route": "/CfVisualDragDropWorkflowBuilderBacked",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Cicd Agents",
+    "name": "Cicd Agents Page",
     "canonicalKey": "agent cicd",
     "aliases": [
-      "Cicd Agents Page"
+      "Cicd Agents"
     ],
     "kinds": [
       "page"
@@ -1423,17 +1207,19 @@
   {
     "name": "Comments",
     "canonicalKey": "comment",
-    "aliases": [],
+    "aliases": [
+      "Comments Page"
+    ],
     "kinds": [
       "api",
       "page"
     ],
     "routes": [
+      "/CommentsPage",
       "/api/docs/[id]/comments",
       "/api/notes/[id]/comments",
       "/articles/:articleId/comments",
-      "/comments",
-      "comments"
+      "/comments"
     ],
     "sourceProjects": [
       "AIDeepfakeDetectionPlatform",
@@ -1449,23 +1235,16 @@
     ],
     "evidence": [
       {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:65",
-        "route": "comments",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:87",
+        "path": "backend/src/routes/index.js:96",
         "route": "/articles/:articleId/comments",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:88",
+        "path": "backend/src/routes/index.js:97",
         "route": "/articles/:articleId/comments",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
@@ -1482,6 +1261,13 @@
         "path": "src/pages/api/notes/[id]/comments.ts",
         "route": "/api/notes/[id]/comments",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "saas-challengers",
+        "path": "frontend/src/pages/CommentsPage.tsx",
+        "route": "/CommentsPage",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       },
       {
         "kind": "api",
@@ -1503,32 +1289,13 @@
         "path": "frontend/src/components/Layout.jsx:64",
         "route": "/comments",
         "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      }
-    ]
-  },
-  {
-    "name": "Compile",
-    "canonicalKey": "compile",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/:id/compile"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
+      },
       {
-        "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/visualBuilder.js:39",
-        "route": "/:id/compile",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+        "kind": "page",
+        "sourceProject": "AIFineTuningPlatform",
+        "path": "frontend/src/pages/CommentsPage.jsx",
+        "route": "/CommentsPage",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
       }
     ]
   },
@@ -1636,21 +1403,17 @@
   {
     "name": "Cost Optimize",
     "canonicalKey": "cost optimize",
-    "aliases": [
-      "Optimize Cost"
-    ],
+    "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
       "/ai/cost-optimize",
-      "/cost-optimize",
-      "/optimize-cost"
+      "/cost-optimize"
     ],
     "sourceProjects": [
       "AIDevOpsInfrastructure",
-      "AIobservability",
-      "integrator"
+      "AIobservability"
     ],
     "consolidatedFromApps": [
       "ai-ml-platforms-dev-tools/assistant",
@@ -1666,43 +1429,10 @@
       },
       {
         "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/ai.js:244",
-        "route": "/optimize-cost",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIobservability",
         "path": "backend/app/api/v1/ai.py:470",
         "route": "/ai/cost-optimize",
         "originApp": "ai-ml-platforms-dev-tools/assistant"
-      }
-    ]
-  },
-  {
-    "name": "Data Quality Rules",
-    "canonicalKey": "data quality rule",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/data-quality-rules"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/ai.js:261",
-        "route": "/data-quality-rules",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
   },
@@ -1717,14 +1447,17 @@
     "routes": [
       "/api/bulk/delete",
       "/bulk/:featureKey/delete",
-      "/bulk/delete"
+      "/bulk/delete",
+      "/memories/:id/delete"
     ],
     "sourceProjects": [
+      "AIAgentMemoryStore",
       "AIDeepfakeDetectionPlatform",
       "AIQuantumComputingAssistant",
       "aIDocumentationAssistant"
     ],
     "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/agent-observability-plus",
       "ai-ml-platforms-dev-tools/dev-ops-infrastructure",
       "ai-ml-platforms-dev-tools/dynamiclocationaware",
       "ai-ml-platforms-dev-tools/rag-platform"
@@ -1739,10 +1472,10 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIDeepfakeDetectionPlatform",
-        "path": "backend/src/routes/extra.js:629",
-        "route": "/bulk/:featureKey/delete",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
+        "sourceProject": "AIAgentMemoryStore",
+        "path": "backend/routes/tenantMemoryWorkflow.js:8",
+        "route": "/memories/:id/delete",
+        "originApp": "ai-ml-platforms-dev-tools/agent-observability-plus"
       },
       {
         "kind": "api",
@@ -1750,18 +1483,25 @@
         "path": "server/routes/crudFactory.js:194",
         "route": "/bulk/delete",
         "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDeepfakeDetectionPlatform",
+        "path": "backend/src/routes/extra.js:629",
+        "route": "/bulk/:featureKey/delete",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
       }
     ]
   },
   {
-    "name": "Detect Flow Anomalies",
-    "canonicalKey": "anomaly detect flow",
+    "name": "Deliver",
+    "canonicalKey": "deliver",
     "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
-      "/detect-flow-anomalies"
+      "/deliver"
     ],
     "sourceProjects": [
       "integrator"
@@ -1773,8 +1513,8 @@
       {
         "kind": "api",
         "sourceProject": "integrator",
-        "path": "backend/src/routes/ai.js:227",
-        "route": "/detect-flow-anomalies",
+        "path": "backend/test/e2e.test.js:97",
+        "route": "/deliver",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -1801,32 +1541,6 @@
         "sourceProject": "aIDocumentationAssistant",
         "path": "src/pages/api/ai/diff-soap-summary.ts",
         "route": "/api/ai/diff-soap-summary",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Discover Connectors",
-    "canonicalKey": "connector discover",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/discover-connectors"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/ai.js:210",
-        "route": "/discover-connectors",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -1881,22 +1595,20 @@
     "sourceProjects": [
       "AIBrowserExtensionPlatform",
       "AIProductivityHub",
-      "aIDocumentationAssistant",
-      "pdfgenius"
+      "aIDocumentationAssistant"
     ],
     "consolidatedFromApps": [
       "ai-ml-platforms-dev-tools/browser-extension-platform",
       "ai-ml-platforms-dev-tools/dev-ops-infrastructure",
-      "ai-ml-platforms-dev-tools/pdfgenius-merged",
       "ai-ml-platforms-dev-tools/product-management-copilot"
     ],
     "evidence": [
       {
-        "kind": "page",
-        "sourceProject": "pdfgenius",
-        "path": "src/App.js:77",
-        "route": "/docs",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+        "kind": "api",
+        "sourceProject": "AIBrowserExtensionPlatform",
+        "path": "backend/routes/extensions.js:251",
+        "route": "/rag/docs",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
       },
       {
         "kind": "page",
@@ -1914,17 +1626,36 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIBrowserExtensionPlatform",
-        "path": "backend/routes/extensions.js:251",
-        "route": "/rag/docs",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIProductivityHub",
-        "path": "backend/server.js:195",
+        "path": "backend/server.js:126",
         "route": "/api/docs",
         "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      }
+    ]
+  },
+  {
+    "name": "Document Advice",
+    "canonicalKey": "advice document",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/api/application-ai/document-advice"
+    ],
+    "sourceProjects": [
+      "aIDocumentationAssistant"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "aIDocumentationAssistant",
+        "path": "src/pages/api/application-ai/document-advice.ts",
+        "route": "/api/application-ai/document-advice",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
   },
@@ -2037,7 +1768,7 @@
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:175",
+        "path": "backend/src/routes/index.js:184",
         "route": "/ai/duplicate-check",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
@@ -2141,32 +1872,6 @@
     ]
   },
   {
-    "name": "Enable",
-    "canonicalKey": "enable",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/wizard/enable"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/customViews.js:117",
-        "route": "/wizard/enable",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
     "name": "Enums",
     "canonicalKey": "enum",
     "aliases": [],
@@ -2214,6 +1919,32 @@
         "sourceProject": "aIDocumentationAssistant",
         "path": "src/pages/api/notes/export-fhir.ts",
         "route": "/api/notes/export-fhir",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      }
+    ]
+  },
+  {
+    "name": "Fail",
+    "canonicalKey": "fail",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/fail"
+    ],
+    "sourceProjects": [
+      "integrator"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "integrator",
+        "path": "backend/test/e2e.test.js:132",
+        "route": "/fail",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -2334,14 +2065,14 @@
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:205",
+        "path": "backend/src/routes/index.js:214",
         "route": "/ai/faqs",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:207",
+        "path": "backend/src/routes/index.js:216",
         "route": "/ai/faqs",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
@@ -2478,6 +2209,195 @@
     ]
   },
   {
+    "name": "Forgot Password",
+    "canonicalKey": "forgot password",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/ForgotPassword",
+      "/api/auth/forgot-password",
+      "/auth/forgot-password",
+      "/forgot-password"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP",
+      "AIDynamiclocationaware",
+      "AIEmailTriageResponseAgent",
+      "AIKnowledgeBaseWikiGenerator",
+      "AIOnboardingFlowCreator",
+      "AIProductivityHub",
+      "AiBusinessAutomation",
+      "AiDataAnalyst",
+      "aIDocumentationAssistant",
+      "ai_business_business_automation",
+      "multi_agents",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/automateinternational",
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure",
+      "ai-ml-platforms-dev-tools/dynamiclocationaware",
+      "ai-ml-platforms-dev-tools/mcp-server",
+      "ai-ml-platforms-dev-tools/meeting-agent",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged",
+      "ai-ml-platforms-dev-tools/product-management-copilot",
+      "ai-ml-platforms-dev-tools/software-for-agents-merged",
+      "ai-ml-platforms-dev-tools/synthetic-data-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:40",
+        "route": "/auth/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/App.js:71",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/FeatureShowcase.js:14",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/ForgotPassword.js",
+        "route": "/ForgotPassword",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "aIDocumentationAssistant",
+        "path": "src/pages/api/auth/forgot-password.ts",
+        "route": "/api/auth/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "aIDocumentationAssistant",
+        "path": "src/pages/forgot-password.tsx",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIEmailTriageResponseAgent",
+        "path": "backend/src/routes/auth.js:111",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/auth.js:16",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/App.jsx:59",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/ForgotPassword.jsx",
+        "route": "/ForgotPassword",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/ForgotPassword/index.js",
+        "route": "/ForgotPassword",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/auth.routes.js:106",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIProductivityHub",
+        "path": "backend/routes/auth.js:178",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIProductivityHub",
+        "path": "frontend/src/pages/ForgotPassword.js",
+        "route": "/ForgotPassword",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIOnboardingFlowCreator",
+        "path": "backend/src/routes/index.js:30",
+        "route": "/auth/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDynamiclocationaware",
+        "path": "server/routes/auth.js:83",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/auth.js:73",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "multi_agents",
+        "path": "src/App.js:91",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiDataAnalyst",
+        "path": "backend/src/routes/auth.js:189",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/synthetic-data-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiBusinessAutomation",
+        "path": "backend/src/routes/auth.js:98",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/auth.ts:332",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      }
+    ]
+  },
+  {
     "name": "Gap AI Answer Question",
     "canonicalKey": "ai answer gap question",
     "aliases": [],
@@ -2499,32 +2419,6 @@
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
         "path": "frontend/src/pages/GapAiAnswerQuestion.jsx",
         "route": "/GapAiAnswerQuestion",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Gap AI Auto Doc Generator For Integrations",
-    "canonicalKey": "ai auto doc for gap generator integration",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/GapAiAutoDocGeneratorForIntegrations"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/GapAiAutoDocGeneratorForIntegrations.jsx",
-        "route": "/GapAiAutoDocGeneratorForIntegrations",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -2577,84 +2471,6 @@
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
         "path": "frontend/src/pages/GapAiBrokenLinkDetection.jsx",
         "route": "/GapAiBrokenLinkDetection",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Gap AI Covers Mapping Error Workflow Cost",
-    "canonicalKey": "ai cost covers error gap mapping workflow",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/GapAiCoversMappingErrorWorkflowCost"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/GapAiCoversMappingErrorWorkflowCost.jsx",
-        "route": "/GapAiCoversMappingErrorWorkflowCost",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Gap AI For Replay And Fix On",
-    "canonicalKey": "ai and fix for gap on replay",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/GapAiForReplayAndFixOn"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/GapAiForReplayAndFixOn.jsx",
-        "route": "/GapAiForReplayAndFixOn",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Gap AI Powered Data Masking Pii Detection",
-    "canonicalKey": "ai data detection gap masking pii powered",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/GapAiPoweredDataMaskingPiiDetection"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/GapAiPoweredDataMaskingPiiDetection.jsx",
-        "route": "/GapAiPoweredDataMaskingPiiDetection",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -2894,32 +2710,6 @@
     ]
   },
   {
-    "name": "Gap No Audit Log Review Ui",
-    "canonicalKey": "audit gap log no review ui",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/GapNoAuditLogReviewUi"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/GapNoAuditLogReviewUi.jsx",
-        "route": "/GapNoAuditLogReviewUi",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
     "name": "Gap No Change Management Workflow",
     "canonicalKey": "change gap no workflow",
     "aliases": [],
@@ -2998,34 +2788,8 @@
     ]
   },
   {
-    "name": "Gap No Marketplace For Community Connectors",
-    "canonicalKey": "community connector for gap marketplace no",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/GapNoMarketplaceForCommunityConnectors"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/GapNoMarketplaceForCommunityConnectors.jsx",
-        "route": "/GapNoMarketplaceForCommunityConnectors",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
     "name": "Gap No Multi Tenant Organisation Scoping In Pages Observed",
-    "canonicalKey": "gap in multi no observed organisation pages scoping tenant",
+    "canonicalKey": "gap in multi no observed organisation page scoping tenant",
     "aliases": [],
     "kinds": [
       "page"
@@ -3050,34 +2814,8 @@
     ]
   },
   {
-    "name": "Gap No Pre Built Connector Library Salesforce",
-    "canonicalKey": "built connector gap library no pre salesforce",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/GapNoPreBuiltConnectorLibrarySalesforce"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/GapNoPreBuiltConnectorLibrarySalesforce.jsx",
-        "route": "/GapNoPreBuiltConnectorLibrarySalesforce",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
     "name": "Gap No Public API Tokens Management Beyond Integrations",
-    "canonicalKey": "api beyond gap integration no public tokens",
+    "canonicalKey": "api beyond gap integration no public token",
     "aliases": [],
     "kinds": [
       "page"
@@ -3097,58 +2835,6 @@
         "sourceProject": "aIDocumentationAssistant",
         "path": "src/pages/api/batch03-gap/gap-no-public-api-tokens-management-beyond-integrations.js",
         "route": "/api/batch03-gap/gap-no-public-api-tokens-management-beyond-integrations",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Gap No Sdk For Custom Connector Authors",
-    "canonicalKey": "author connector custom for gap no sdk",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/GapNoSdkForCustomConnectorAuthors"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/GapNoSdkForCustomConnectorAuthors.jsx",
-        "route": "/GapNoSdkForCustomConnectorAuthors",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Gap No Sla Based Pricing Metering",
-    "canonicalKey": "based gap metering no pricing sla",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/GapNoSlaBasedPricingMetering"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/GapNoSlaBasedPricingMetering.jsx",
-        "route": "/GapNoSlaBasedPricingMetering",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -3214,58 +2900,6 @@
         "path": "frontend/src/pages/GapNoSmsNotification.jsx",
         "route": "/GapNoSmsNotification",
         "originApp": "ai-ml-platforms-dev-tools/synthetic-data-generator"
-      }
-    ]
-  },
-  {
-    "name": "Gap No Tenant Isolation",
-    "canonicalKey": "gap isolation no tenant",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/GapNoTenantIsolation"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/GapNoTenantIsolation.jsx",
-        "route": "/GapNoTenantIsolation",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Gap No Visual Workflow Builder Ui",
-    "canonicalKey": "builder gap no ui visual workflow",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/GapNoVisualWorkflowBuilderUi"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/GapNoVisualWorkflowBuilderUi.jsx",
-        "route": "/GapNoVisualWorkflowBuilderUi",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
   },
@@ -3348,84 +2982,6 @@
     ]
   },
   {
-    "name": "Gap Streaming Chat Assistant With Flow Execution",
-    "canonicalKey": "assistant chat execution flow gap streaming with",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/GapStreamingChatAssistantWithFlowExecution"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/GapStreamingChatAssistantWithFlowExecution.jsx",
-        "route": "/GapStreamingChatAssistantWithFlowExecution",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Generate Mapping",
-    "canonicalKey": "generate mapping",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/generate-mapping"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/ai.js:48",
-        "route": "/generate-mapping",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Generate Transformation",
-    "canonicalKey": "generate transformation",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/generate-transformation"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/ai.js:149",
-        "route": "/generate-transformation",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
     "name": "Github",
     "canonicalKey": "github",
     "aliases": [],
@@ -3471,7 +3027,7 @@
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:111",
+        "path": "backend/src/routes/index.js:120",
         "route": "/versions/compare/:id1/:id2",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
@@ -3530,14 +3086,14 @@
     ]
   },
   {
-    "name": "Integration Id",
-    "canonicalKey": "id integration",
+    "name": "Integration Advice",
+    "canonicalKey": "advice integration",
     "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
-      "/:integrationId"
+      "/integration-advice"
     ],
     "sourceProjects": [
       "integrator"
@@ -3549,8 +3105,8 @@
       {
         "kind": "api",
         "sourceProject": "integrator",
-        "path": "backend/src/routes/autoDocs.js:41",
-        "route": "/:integrationId",
+        "path": "backend/src/routes/runtimeAi.js:8",
+        "route": "/integration-advice",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -3611,27 +3167,6 @@
     "evidence": [
       {
         "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:80",
-        "route": "/knowledge-graph",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/components/Layout.tsx:76",
-        "route": "/knowledge-graph",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/pages/KnowledgeGraphPage.tsx",
-        "route": "/KnowledgeGraphPage",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
         "path": "frontend/src/App.js:110",
         "route": "knowledge-graph",
@@ -3650,6 +3185,20 @@
         "path": "frontend/src/pages/KnowledgeGraph.js",
         "route": "/KnowledgeGraph",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "company-brain",
+        "path": "frontend/src/components/Layout.tsx:76",
+        "route": "/knowledge-graph",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "company-brain",
+        "path": "frontend/src/pages/KnowledgeGraphPage.tsx",
+        "route": "/KnowledgeGraphPage",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       },
       {
         "kind": "navigation",
@@ -3727,63 +3276,14 @@
     ]
   },
   {
-    "name": "Listings",
-    "canonicalKey": "listing",
+    "name": "Logout All",
+    "canonicalKey": "all logout",
     "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
-      "/listings"
-    ],
-    "sourceProjects": [
-      "AIWorkflowCapture",
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/code-interpreter",
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIWorkflowCapture",
-        "path": "backend/routes/marketplace.js:27",
-        "route": "/listings",
-        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIWorkflowCapture",
-        "path": "backend/routes/marketplace.js:7",
-        "route": "/listings",
-        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/connectorMarketplace.js:10",
-        "route": "/listings",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/connectorMarketplace.js:17",
-        "route": "/listings",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Mappings",
-    "canonicalKey": "mapping",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/mappings"
+      "/logout-all"
     ],
     "sourceProjects": [
       "integrator"
@@ -3795,15 +3295,8 @@
       {
         "kind": "api",
         "sourceProject": "integrator",
-        "path": "backend/src/routes/customViews.js:142",
-        "route": "/mappings",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/customViews.js:146",
-        "route": "/mappings",
+        "path": "backend/src/routes/auth.js:60",
+        "route": "/logout-all",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -3951,10 +3444,17 @@
     "evidence": [
       {
         "kind": "page",
-        "sourceProject": "makepdf",
-        "path": "makepdf/web/routes/markup_route.py:56",
-        "route": "/note",
-        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+        "sourceProject": "AIBrowserExtensionPlatform",
+        "path": "frontend/src/App.js:34",
+        "route": "/notes",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIBrowserExtensionPlatform",
+        "path": "frontend/src/pages/Dashboard.js:22",
+        "route": "/notes",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
       },
       {
         "kind": "page",
@@ -3972,17 +3472,10 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AIBrowserExtensionPlatform",
-        "path": "frontend/src/App.js:34",
-        "route": "/notes",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIBrowserExtensionPlatform",
-        "path": "frontend/src/pages/Dashboard.js:22",
-        "route": "/notes",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+        "sourceProject": "makepdf",
+        "path": "makepdf/web/routes/markup_route.py:53",
+        "route": "/note",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
       }
     ]
   },
@@ -4087,14 +3580,14 @@
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:198",
+        "path": "backend/src/routes/index.js:207",
         "route": "/ai/outdated-content",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:200",
+        "path": "backend/src/routes/index.js:209",
         "route": "/ai/outdated-content",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
@@ -4200,7 +3693,6 @@
       "aIDocumentationAssistant",
       "ai_business_business_automation",
       "document_management",
-      "merged2",
       "multi_agents",
       "pdfgenius"
     ],
@@ -4219,57 +3711,15 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AIAppointmentSchedulerwithNLP",
-        "path": "backend/src/routes/auth.js:13",
-        "route": "/profile",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pdfgenius",
-        "path": "src/routes/auth.routes.js:115",
-        "route": "/profile",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIOnboardingFlowCreator",
-        "path": "backend/src/routes/index.js:35",
-        "route": "/auth/profile",
-        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIOnboardingFlowCreator",
-        "path": "backend/src/routes/index.js:36",
-        "route": "/auth/profile",
-        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIOnboardingFlowCreator",
-        "path": "frontend/src/App.js:134",
-        "route": "/profile",
-        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIOnboardingFlowCreator",
-        "path": "frontend/src/pages/Profile.js",
-        "route": "/Profile",
-        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:36",
+        "path": "backend/src/routes/index.js:45",
         "route": "/auth/profile",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:37",
+        "path": "backend/src/routes/index.js:46",
         "route": "/auth/profile",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
@@ -4323,23 +3773,44 @@
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
+        "kind": "api",
+        "sourceProject": "AIEmailTriageResponseAgent",
+        "path": "backend/src/routes/auth.js:173",
+        "route": "/profile",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/auth.js:14",
+        "route": "/profile",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/auth.routes.js:84",
+        "route": "/profile",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
         "kind": "navigation",
         "sourceProject": "AIProductivityHub",
-        "path": "frontend/src/components/Sidebar.js:58",
+        "path": "frontend/src/components/Sidebar.js:45",
         "route": "",
         "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
       },
       {
         "kind": "page",
         "sourceProject": "AIProductivityHub",
-        "path": "frontend/src/App.js:127",
+        "path": "frontend/src/App.js:118",
         "route": "/profile",
         "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
       },
       {
         "kind": "page",
         "sourceProject": "AIProductivityHub",
-        "path": "frontend/src/components/Sidebar.js:58",
+        "path": "frontend/src/components/Sidebar.js:45",
         "route": "/profile",
         "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
       },
@@ -4366,10 +3837,80 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIEmailTriageResponseAgent",
-        "path": "backend/src/routes/auth.js:162",
+        "sourceProject": "AIOnboardingFlowCreator",
+        "path": "backend/src/routes/index.js:35",
+        "route": "/auth/profile",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIOnboardingFlowCreator",
+        "path": "backend/src/routes/index.js:37",
+        "route": "/auth/profile",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIOnboardingFlowCreator",
+        "path": "frontend/src/App.js:134",
         "route": "/profile",
-        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIOnboardingFlowCreator",
+        "path": "frontend/src/pages/Profile.js",
+        "route": "/Profile",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIassistant",
+        "path": "frontend/src/App.js:62",
+        "route": "/profile",
+        "originApp": "ai-ml-platforms-dev-tools/assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIassistant",
+        "path": "frontend/src/pages/Profile.js",
+        "route": "/Profile",
+        "originApp": "ai-ml-platforms-dev-tools/assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHardwareIoT",
+        "path": "backend/src/index.js:173",
+        "route": "/api/auth/profile",
+        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIQuantumComputingAssistant",
+        "path": "server/routes/auth.js:64",
+        "route": "/profile",
+        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIQuantumComputingAssistant",
+        "path": "server/routes/auth.js:77",
+        "route": "/profile",
+        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/auth.js:151",
+        "route": "/profile",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "multi_agents",
+        "path": "src/App.js:112",
+        "route": "profile",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
       },
       {
         "kind": "api",
@@ -4428,58 +3969,9 @@
         "originApp": "ai-ml-platforms-dev-tools/rag-platform"
       },
       {
-        "kind": "page",
-        "sourceProject": "AIassistant",
-        "path": "frontend/src/App.js:62",
-        "route": "/profile",
-        "originApp": "ai-ml-platforms-dev-tools/assistant"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIassistant",
-        "path": "frontend/src/pages/Profile.js",
-        "route": "/Profile",
-        "originApp": "ai-ml-platforms-dev-tools/assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIHardwareIoT",
-        "path": "backend/src/index.js:180",
-        "route": "/api/auth/profile",
-        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIQuantumComputingAssistant",
-        "path": "server/routes/auth.js:51",
-        "route": "/profile",
-        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIQuantumComputingAssistant",
-        "path": "server/routes/auth.js:64",
-        "route": "/profile",
-        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "multi_agents",
-        "path": "backend/src/routes/auth.js:151",
-        "route": "/profile",
-        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "multi_agents",
-        "path": "src/App.js:112",
-        "route": "profile",
-        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
-      },
-      {
         "kind": "api",
         "sourceProject": "AiBusinessAutomation",
-        "path": "backend/src/routes/auth.js:198",
+        "path": "backend/src/routes/auth.js:200",
         "route": "/profile",
         "originApp": "ai-ml-platforms-dev-tools/automateinternational"
       },
@@ -4493,77 +3985,16 @@
       {
         "kind": "api",
         "sourceProject": "ai_business_business_automation",
-        "path": "backend/src/routes/auth.ts:178",
+        "path": "backend/src/routes/auth.ts:190",
         "route": "/profile",
         "originApp": "ai-ml-platforms-dev-tools/automateinternational"
       },
       {
         "kind": "api",
         "sourceProject": "ai_business_business_automation",
-        "path": "backend/src/routes/auth.ts:209",
+        "path": "backend/src/routes/auth.ts:221",
         "route": "/profile",
         "originApp": "ai-ml-platforms-dev-tools/automateinternational"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "merged2",
-        "path": "energy-environment-agriculture/unified/original-source/AIAgricultureAssistant/backend/routes/auth.js:129",
-        "route": "/profile",
-        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "merged2",
-        "path": "energy-environment-agriculture/unified/original-source/AIAgricultureAssistant/backend/routes/auth.js:148",
-        "route": "/profile",
-        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "merged2",
-        "path": "energy-environment-agriculture/unified/original-source/AIAgricultureAssistant/frontend/src/App.js:91",
-        "route": "/profile",
-        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "merged2",
-        "path": "energy-environment-agriculture/unified/original-source/AIAgricultureAssistant/frontend/src/pages/Dashboard.jsx:74",
-        "route": "/profile",
-        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "merged2",
-        "path": "energy-environment-agriculture/unified/original-source/AIAgricultureAssistant/frontend/src/pages/ProfilePage.jsx",
-        "route": "/ProfilePage",
-        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
-      }
-    ]
-  },
-  {
-    "name": "Provisioned",
-    "canonicalKey": "provisioned",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/wizard/provisioned"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/customViews.js:137",
-        "route": "/wizard/provisioned",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
   },
@@ -4610,17 +4041,17 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIFineTuningPlatform",
-        "path": "backend/src/routes/modelMarketplace.js:70",
-        "route": "/:id/publish",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "api",
         "sourceProject": "mcpServer",
         "path": "backend/routes/marketplace.js:34",
         "route": "/publish",
         "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIFineTuningPlatform",
+        "path": "backend/src/routes/modelMarketplace.js:70",
+        "route": "/:id/publish",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
       }
     ]
   },
@@ -4686,15 +4117,18 @@
     ],
     "routes": [
       "/api/billing/queue",
-      "/queue"
+      "/queue",
+      "/visualizations/:id/queue"
     ],
     "sourceProjects": [
       "AIDeepfakeDetectionPlatform",
+      "AiDataAnalyst",
       "aIDocumentationAssistant"
     ],
     "consolidatedFromApps": [
       "ai-ml-platforms-dev-tools/dev-ops-infrastructure",
-      "ai-ml-platforms-dev-tools/rag-platform"
+      "ai-ml-platforms-dev-tools/rag-platform",
+      "ai-ml-platforms-dev-tools/synthetic-data-generator"
     ],
     "evidence": [
       {
@@ -4710,6 +4144,13 @@
         "path": "backend/src/routes/customViews.js:329",
         "route": "/queue",
         "originApp": "ai-ml-platforms-dev-tools/rag-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiDataAnalyst",
+        "path": "backend/src/governance/routes.js:16",
+        "route": "/visualizations/:id/queue",
+        "originApp": "ai-ml-platforms-dev-tools/synthetic-data-generator"
       }
     ]
   },
@@ -4809,14 +4250,14 @@
     ]
   },
   {
-    "name": "Refresh All",
-    "canonicalKey": "all refresh",
+    "name": "Recovered",
+    "canonicalKey": "recovered",
     "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
-      "/refresh-all"
+      "/recovered"
     ],
     "sourceProjects": [
       "integrator"
@@ -4828,8 +4269,8 @@
       {
         "kind": "api",
         "sourceProject": "integrator",
-        "path": "backend/src/routes/autoDocs.js:47",
-        "route": "/refresh-all",
+        "path": "backend/test/e2e.test.js:170",
+        "route": "/recovered",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -4847,9 +4288,7 @@
       "/api/auth/register",
       "/auth/register",
       "/register",
-      "/sdk/register",
       "/webhooks/register",
-      "/white-label/register",
       "/workflows/register"
     ],
     "sourceProjects": [
@@ -4858,6 +4297,7 @@
       "AIAutonomousWebScrapingAgent",
       "AIBrowserExtensionPlatform",
       "AIChatbotBuilder",
+      "AICodeInterpreter",
       "AIDeepfakeDetectionPlatform",
       "AIDigitalTwinPlatform",
       "AIDynamiclocationaware",
@@ -4868,7 +4308,6 @@
       "AIModelCostOrchestrator",
       "AIMultiAgentSimulationPlatform",
       "AIOnboardingFlowCreator",
-      "AIProductManagementCopilot",
       "AIProductivityHub",
       "AIQuantumComputingAssistant",
       "AIRAGPlatform",
@@ -4879,12 +4318,9 @@
       "aIDocumentationAssistant",
       "ai_business_business_automation",
       "document_management",
-      "integrator",
       "makepdf",
-      "merged2",
       "multi_agents",
       "noCodeAIAgency",
-      "pdfgenius",
       "saas-challengers"
     ],
     "consolidatedFromApps": [
@@ -4906,57 +4342,36 @@
     "evidence": [
       {
         "kind": "api",
+        "sourceProject": "AIBrowserExtensionPlatform",
+        "path": "backend/routes/auth.js:33",
+        "route": "/register",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITestGenerationPlatform",
+        "path": "backend/routes/auth.js:8",
+        "route": "/register",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIChatbotBuilder",
-        "path": "backend/routes/auth.js:27",
+        "path": "backend/routes/auth.js:33",
         "route": "/register",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
       },
       {
         "kind": "api",
-        "sourceProject": "AIAppointmentSchedulerwithNLP",
-        "path": "backend/src/routes/auth.js:12",
+        "sourceProject": "AICodeInterpreter",
+        "path": "backend/routes/auth.js:7",
         "route": "/register",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "noCodeAIAgency",
-        "path": "src/app/register/page.tsx",
-        "route": "/register",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pdfgenius",
-        "path": "src/routes/aiExtras.routes.js:86",
-        "route": "/white-label/register",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIOnboardingFlowCreator",
-        "path": "backend/src/routes/index.js:29",
-        "route": "/auth/register",
-        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "makepdf",
-        "path": "makepdf/web/routes/cloud_storage.py:34",
-        "route": "/webhooks/register",
-        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "saas-challengers",
-        "path": "backend/routes/auth.js:6",
-        "route": "/register",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
       },
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:28",
+        "path": "backend/src/routes/index.js:36",
         "route": "/auth/register",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
@@ -4990,50 +4405,50 @@
       },
       {
         "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/auth.js:59",
+        "sourceProject": "saas-challengers",
+        "path": "backend/routes/auth.js:19",
         "route": "/register",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       },
       {
         "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/connectorLibrary.js:30",
-        "route": "/sdk/register",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+        "sourceProject": "AIAutonomousWebScrapingAgent",
+        "path": "backend/routes/auth.js:31",
+        "route": "/register",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
       },
       {
         "kind": "api",
-        "sourceProject": "AIBrowserExtensionPlatform",
-        "path": "backend/routes/auth.js:32",
+        "sourceProject": "AIEmailTriageResponseAgent",
+        "path": "backend/src/routes/auth.js:11",
         "route": "/register",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
       },
       {
         "kind": "api",
-        "sourceProject": "AITestGenerationPlatform",
-        "path": "backend/routes/auth.js:8",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/auth.js:12",
         "route": "/register",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
       },
       {
-        "kind": "api",
-        "sourceProject": "AIProductManagementCopilot",
-        "path": "server/routes/auth.js:8",
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/register/page.tsx",
         "route": "/register",
-        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
       },
       {
         "kind": "api",
         "sourceProject": "AIProductivityHub",
-        "path": "backend/routes/auth.js:12",
+        "path": "backend/routes/auth.js:39",
         "route": "/register",
         "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
       },
       {
         "kind": "api",
         "sourceProject": "document_management",
-        "path": "backend/src/routes/setupRoutes.ts:155",
+        "path": "backend/src/routes/setupRoutes.ts:44",
         "route": "/api/auth/register",
         "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
       },
@@ -5053,71 +4468,36 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIAutonomousWebScrapingAgent",
-        "path": "backend/routes/auth.js:30",
-        "route": "/register",
-        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+        "sourceProject": "AIOnboardingFlowCreator",
+        "path": "backend/src/routes/index.js:29",
+        "route": "/auth/register",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
       },
       {
-        "kind": "api",
-        "sourceProject": "AIEmailTriageResponseAgent",
-        "path": "backend/src/routes/auth.js:11",
-        "route": "/register",
-        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDeepfakeDetectionPlatform",
-        "path": "backend/src/routes/auth.js:52",
-        "route": "/register",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDigitalTwinPlatform",
-        "path": "server/routes/auth.js:10",
-        "route": "/register",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIFineTuningPlatform",
-        "path": "backend/src/routes/auth.js:58",
-        "route": "/register",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIRAGPlatform",
-        "path": "backend/routers/auth.py:77",
-        "route": "/register",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AiDataAnalyst",
-        "path": "backend/src/routes/auth.js:75",
-        "route": "/register",
-        "originApp": "ai-ml-platforms-dev-tools/synthetic-data-generator"
+        "kind": "page",
+        "sourceProject": "makepdf",
+        "path": "makepdf/web/routes/cloud_storage.py:72",
+        "route": "/webhooks/register",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
       },
       {
         "kind": "api",
         "sourceProject": "AIpoweredinteractive",
-        "path": "backend/routes/auth.js:37",
+        "path": "backend/routes/auth.js:54",
         "route": "/register",
         "originApp": "ai-ml-platforms-dev-tools/assistant"
       },
       {
         "kind": "api",
         "sourceProject": "AIDynamiclocationaware",
-        "path": "server/routes/auth.js:56",
+        "path": "server/routes/auth.js:55",
         "route": "/register",
         "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
       },
       {
         "kind": "api",
         "sourceProject": "AIHardwareIoT",
-        "path": "backend/src/index.js:134",
+        "path": "backend/src/index.js:127",
         "route": "/api/auth/register",
         "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
       },
@@ -5138,7 +4518,7 @@
       {
         "kind": "api",
         "sourceProject": "AIModelCostOrchestrator",
-        "path": "server/routes/auth.js:53",
+        "path": "server/routes/auth.js:54",
         "route": "/register",
         "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
       },
@@ -5152,7 +4532,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMultiAgentSimulationPlatform",
-        "path": "backend/routes/auth.js:9",
+        "path": "backend/routes/auth.js:32",
         "route": "/register",
         "originApp": "ai-ml-platforms-dev-tools/mcp-server"
       },
@@ -5179,6 +4559,41 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AIDeepfakeDetectionPlatform",
+        "path": "backend/src/routes/auth.js:54",
+        "route": "/register",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDigitalTwinPlatform",
+        "path": "server/routes/auth.js:11",
+        "route": "/register",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIFineTuningPlatform",
+        "path": "backend/src/routes/auth.js:21",
+        "route": "/register",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIRAGPlatform",
+        "path": "backend/routers/auth.py:81",
+        "route": "/register",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiDataAnalyst",
+        "path": "backend/src/routes/auth.js:75",
+        "route": "/register",
+        "originApp": "ai-ml-platforms-dev-tools/synthetic-data-generator"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIAutomateinternational",
         "path": "backend/routes/auth.js:9",
         "route": "/register",
@@ -5187,14 +4602,14 @@
       {
         "kind": "api",
         "sourceProject": "AiBusinessAutomation",
-        "path": "backend/src/routes/auth.js:48",
+        "path": "backend/src/routes/auth.js:50",
         "route": "/register",
         "originApp": "ai-ml-platforms-dev-tools/automateinternational"
       },
       {
         "kind": "api",
         "sourceProject": "ai_business_business_automation",
-        "path": "backend/src/routes/auth.ts:84",
+        "path": "backend/src/routes/auth.ts:89",
         "route": "/register",
         "originApp": "ai-ml-platforms-dev-tools/automateinternational"
       },
@@ -5202,13 +4617,6 @@
         "kind": "page",
         "sourceProject": "ai_business_business_automation",
         "path": "frontend/src/app/register/page.tsx",
-        "route": "/register",
-        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "merged2",
-        "path": "energy-environment-agriculture/unified/original-source/AIAgricultureAssistant/backend/routes/auth.js:12",
         "route": "/register",
         "originApp": "ai-ml-platforms-dev-tools/automateinternational"
       }
@@ -5290,8 +4698,7 @@
       "api"
     ],
     "routes": [
-      "/diagnose/:runId",
-      "/replay/:runId"
+      "/runs/:runId"
     ],
     "sourceProjects": [
       "integrator"
@@ -5303,15 +4710,8 @@
       {
         "kind": "api",
         "sourceProject": "integrator",
-        "path": "backend/src/routes/replayFix.js:20",
-        "route": "/diagnose/:runId",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/replayFix.js:41",
-        "route": "/replay/:runId",
+        "path": "backend/src/routes/workflows.js:187",
+        "route": "/runs/:runId",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -5343,58 +4743,6 @@
     ]
   },
   {
-    "name": "Scan Record",
-    "canonicalKey": "record scan",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/scan-record"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/piiMasking.js:38",
-        "route": "/scan-record",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Schema Alignment",
-    "canonicalKey": "alignment schema",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/schema-alignment"
-    ],
-    "sourceProjects": [
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/ai.js:282",
-        "route": "/schema-alignment",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
     "name": "Search Optimize",
     "canonicalKey": "optimize search",
     "aliases": [],
@@ -5414,14 +4762,14 @@
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:192",
+        "path": "backend/src/routes/index.js:201",
         "route": "/ai/search-optimize",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:194",
+        "path": "backend/src/routes/index.js:203",
         "route": "/ai/search-optimize",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
@@ -5710,14 +5058,14 @@
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:153",
+        "path": "backend/src/routes/index.js:162",
         "route": "/smart-suggestions",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:155",
+        "path": "backend/src/routes/index.js:164",
         "route": "/smart-suggestions",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
@@ -5816,7 +5164,7 @@
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:50",
+        "path": "backend/src/routes/index.js:59",
         "route": "/articles/:id/submit-for-review",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
@@ -5842,7 +5190,7 @@
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:164",
+        "path": "backend/src/routes/index.js:173",
         "route": "/ai/suggest-articles",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
@@ -5888,10 +5236,38 @@
     "evidence": [
       {
         "kind": "api",
+        "sourceProject": "AIBrowserExtensionPlatform",
+        "path": "backend/routes/ai.js:338",
+        "route": "/summarize",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
         "sourceProject": "ai-operating-system-for-companies",
         "path": "backend/routes/gap-nonai-transcripts.js:108",
         "route": "/:id/summarize",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:174",
+        "route": "/ai/summarize",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "aIDocumentationAssistant",
+        "path": "src/pages/api/notes/[id]/ai/summarize.ts",
+        "route": "/api/notes/[id]/ai/summarize",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIEmailTriageResponseAgent",
+        "path": "backend/src/routes/emails.js:371",
+        "route": "/:id/summarize",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
       },
       {
         "kind": "api",
@@ -5908,46 +5284,18 @@
         "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
       },
       {
-        "kind": "page",
-        "sourceProject": "makepdf",
-        "path": "makepdf/web/routes/summarize.py:83",
-        "route": "/summarize",
-        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:165",
-        "route": "/ai/summarize",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "aIDocumentationAssistant",
-        "path": "src/pages/api/notes/[id]/ai/summarize.ts",
-        "route": "/api/notes/[id]/ai/summarize",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIBrowserExtensionPlatform",
-        "path": "backend/routes/ai.js:338",
-        "route": "/summarize",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
-      },
-      {
         "kind": "api",
         "sourceProject": "document_management",
-        "path": "backend/src/routes/documents.ts:1497",
+        "path": "backend/src/routes/documents.ts:1301",
         "route": "/:id/summarize",
         "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
       },
       {
-        "kind": "api",
-        "sourceProject": "AIEmailTriageResponseAgent",
-        "path": "backend/src/routes/emails.js:371",
-        "route": "/:id/summarize",
-        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+        "kind": "page",
+        "sourceProject": "makepdf",
+        "path": "makepdf/web/routes/summarize.py:59",
+        "route": "/summarize",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
       },
       {
         "kind": "api",
@@ -6028,18 +5376,32 @@
     ],
     "evidence": [
       {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:64",
-        "route": "team",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+        "kind": "navigation",
+        "sourceProject": "AIProjectManager",
+        "path": "frontend/src/components/Navbar.jsx:35",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
       },
       {
         "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/pages/TeamPage.tsx",
-        "route": "/TeamPage",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+        "sourceProject": "AIProjectManager",
+        "path": "frontend/src/App.jsx:101",
+        "route": "/team",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIProjectManager",
+        "path": "frontend/src/pages/Dashboard.jsx:11",
+        "route": "/team",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIProjectManager",
+        "path": "frontend/src/pages/Team.jsx",
+        "route": "/Team",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
       },
       {
         "kind": "page",
@@ -6051,14 +5413,14 @@
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:78",
+        "path": "backend/src/routes/index.js:87",
         "route": "/teams",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:80",
+        "path": "backend/src/routes/index.js:89",
         "route": "/teams",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
@@ -6091,32 +5453,11 @@
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
-        "kind": "navigation",
-        "sourceProject": "AIProjectManager",
-        "path": "frontend/src/components/Navbar.jsx:35",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
-      },
-      {
         "kind": "page",
-        "sourceProject": "AIProjectManager",
-        "path": "frontend/src/App.jsx:101",
-        "route": "/team",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIProjectManager",
-        "path": "frontend/src/pages/Dashboard.jsx:11",
-        "route": "/team",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIProjectManager",
-        "path": "frontend/src/pages/Team.jsx",
-        "route": "/Team",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+        "sourceProject": "saas-challengers",
+        "path": "frontend/src/pages/TeamPage.tsx",
+        "route": "/TeamPage",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       },
       {
         "kind": "page",
@@ -6168,7 +5509,7 @@
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:171",
+        "path": "backend/src/routes/index.js:180",
         "route": "/ai/title",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
@@ -6197,41 +5538,6 @@
         "path": "backend/src/routes/customViews.js:81",
         "route": "/topic-coverage-heatmap",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      }
-    ]
-  },
-  {
-    "name": "Topology",
-    "canonicalKey": "topology",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/topology"
-    ],
-    "sourceProjects": [
-      "AINetworkascodeplatform",
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/browser-extension-platform",
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "integrator",
-        "path": "backend/src/routes/customViews.js:78",
-        "route": "/topology",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AINetworkascodeplatform",
-        "path": "backend/routes/customViews.js:40",
-        "route": "/topology",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
       }
     ]
   },
@@ -6371,8 +5677,8 @@
       "AIWorkflowCapture",
       "AIassistant",
       "aIDocumentationAssistant",
+      "ai_business_business_automation",
       "document_management",
-      "merged2",
       "multi_agents",
       "pdfgenius"
     ],
@@ -6436,28 +5742,14 @@
       {
         "kind": "api",
         "sourceProject": "AIWorkflowCapture",
-        "path": "backend/routes/auth.js:37",
+        "path": "backend/routes/auth.js:56",
         "route": "/users",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
       },
       {
         "kind": "api",
-        "sourceProject": "AIAppointmentSchedulerwithNLP",
-        "path": "backend/src/routes/admin.js:11",
-        "route": "/users",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "model",
-        "sourceProject": "pdfgenius",
-        "path": "src/models/User.js",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:146",
+        "path": "backend/src/routes/index.js:155",
         "route": "/users",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
@@ -6505,6 +5797,27 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AIEmailTriageResponseAgent",
+        "path": "backend/src/routes/auth.js:243",
+        "route": "/users",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/admin.js:11",
+        "route": "/users",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "model",
+        "sourceProject": "pdfgenius",
+        "path": "src/models/User.js",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIProductivityHub",
         "path": "backend/routes/admin.js:42",
         "route": "/users",
@@ -6533,10 +5846,94 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIEmailTriageResponseAgent",
-        "path": "backend/src/routes/auth.js:232",
+        "sourceProject": "AIAgentMemoryStore",
+        "path": "backend/routes/auth.js:3",
         "route": "/users",
-        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+        "originApp": "ai-ml-platforms-dev-tools/agent-observability-plus"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAgentObservabilityPlus",
+        "path": "backend/routes/auth.js:3",
+        "route": "/users",
+        "originApp": "ai-ml-platforms-dev-tools/agent-observability-plus"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AILocalFirstAgent",
+        "path": "backend/routes/auth.js:50",
+        "route": "/users",
+        "originApp": "ai-ml-platforms-dev-tools/agent-observability-plus"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIassistant",
+        "path": "frontend/src/components/Sidebar.js:20",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIassistant",
+        "path": "frontend/src/App.js:61",
+        "route": "/users",
+        "originApp": "ai-ml-platforms-dev-tools/assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIassistant",
+        "path": "frontend/src/components/Sidebar.js:20",
+        "route": "/users",
+        "originApp": "ai-ml-platforms-dev-tools/assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIassistant",
+        "path": "frontend/src/pages/Users.js",
+        "route": "/Users",
+        "originApp": "ai-ml-platforms-dev-tools/assistant"
+      },
+      {
+        "kind": "model",
+        "sourceProject": "AIQuantumComputingAssistant",
+        "path": "server/models/User.js",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPersonalContextMCP",
+        "path": "backend/routes/auth.js:39",
+        "route": "/users",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/crud.js:57",
+        "route": "/users",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "multi_agents",
+        "path": "src/App.js:100",
+        "route": "users",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "multi_agents",
+        "path": "src/components/Dashboard/Dashboard.js:14",
+        "route": "/users",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "multi_agents",
+        "path": "src/components/Layout/DashboardLayout.js:19",
+        "route": "/users",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
       },
       {
         "kind": "page",
@@ -6596,106 +5993,15 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIAgentMemoryStore",
-        "path": "backend/routes/auth.js:37",
-        "route": "/users",
-        "originApp": "ai-ml-platforms-dev-tools/agent-observability-plus"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAgentObservabilityPlus",
-        "path": "backend/routes/auth.js:37",
-        "route": "/users",
-        "originApp": "ai-ml-platforms-dev-tools/agent-observability-plus"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AILocalFirstAgent",
-        "path": "backend/routes/auth.js:37",
-        "route": "/users",
-        "originApp": "ai-ml-platforms-dev-tools/agent-observability-plus"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AISyntheticDataGenerator",
         "path": "backend/seed.js:188",
         "route": "/api/users",
         "originApp": "ai-ml-platforms-dev-tools/synthetic-data-generator"
       },
       {
-        "kind": "navigation",
-        "sourceProject": "AIassistant",
-        "path": "frontend/src/components/Sidebar.js:20",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/assistant"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIassistant",
-        "path": "frontend/src/App.js:61",
-        "route": "/users",
-        "originApp": "ai-ml-platforms-dev-tools/assistant"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIassistant",
-        "path": "frontend/src/components/Sidebar.js:20",
-        "route": "/users",
-        "originApp": "ai-ml-platforms-dev-tools/assistant"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIassistant",
-        "path": "frontend/src/pages/Users.js",
-        "route": "/Users",
-        "originApp": "ai-ml-platforms-dev-tools/assistant"
-      },
-      {
-        "kind": "model",
-        "sourceProject": "AIQuantumComputingAssistant",
-        "path": "server/models/User.js",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
-      },
-      {
         "kind": "api",
-        "sourceProject": "AIPersonalContextMCP",
-        "path": "backend/routes/auth.js:37",
-        "route": "/users",
-        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "multi_agents",
-        "path": "backend/src/routes/crud.js:57",
-        "route": "/users",
-        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "multi_agents",
-        "path": "src/App.js:100",
-        "route": "users",
-        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "multi_agents",
-        "path": "src/components/Dashboard/Dashboard.js:14",
-        "route": "/users",
-        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "multi_agents",
-        "path": "src/components/Layout/DashboardLayout.js:19",
-        "route": "/users",
-        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "merged2",
-        "path": "energy-environment-agriculture/unified/original-source/AIAgricultureAssistant/backend/routes/admin.js:51",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/auth.ts:254",
         "route": "/users",
         "originApp": "ai-ml-platforms-dev-tools/automateinternational"
       }
@@ -6710,6 +6016,7 @@
       "page"
     ],
     "routes": [
+      "/VerifyEmail",
       "/api/auth/verify-email",
       "/auth/verify-email",
       "/verify-email"
@@ -6732,15 +6039,8 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AIOnboardingFlowCreator",
-        "path": "backend/src/routes/index.js:32",
-        "route": "/auth/verify-email",
-        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:34",
+        "path": "backend/src/routes/index.js:43",
         "route": "/auth/verify-email",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
@@ -6761,9 +6061,23 @@
       {
         "kind": "api",
         "sourceProject": "AIProductivityHub",
-        "path": "backend/routes/auth.js:192",
+        "path": "backend/routes/auth.js:246",
         "route": "/verify-email",
         "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIProductivityHub",
+        "path": "frontend/src/pages/VerifyEmail.js",
+        "route": "/VerifyEmail",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIOnboardingFlowCreator",
+        "path": "backend/src/routes/index.js:32",
+        "route": "/auth/verify-email",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
       },
       {
         "kind": "api",
@@ -6775,7 +6089,7 @@
       {
         "kind": "api",
         "sourceProject": "ai_business_business_automation",
-        "path": "backend/src/routes/auth.ts:387",
+        "path": "backend/src/routes/auth.ts:425",
         "route": "/verify-email",
         "originApp": "ai-ml-platforms-dev-tools/automateinternational"
       }
@@ -6809,7 +6123,7 @@
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:108",
+        "path": "backend/src/routes/index.js:117",
         "route": "/articles/:articleId/versions",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
@@ -6830,14 +6144,14 @@
       {
         "kind": "api",
         "sourceProject": "document_management",
-        "path": "backend/src/routes/setupRoutes.ts:165",
+        "path": "backend/src/routes/setupRoutes.ts:110",
         "route": "/api/documents/:id/versions",
         "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
       },
       {
         "kind": "api",
         "sourceProject": "document_management",
-        "path": "backend/src/routes/setupRoutes.ts:166",
+        "path": "backend/src/routes/setupRoutes.ts:111",
         "route": "/api/documents/:id/versions",
         "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
       },
