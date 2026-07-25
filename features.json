@@ -4,10 +4,12 @@
     "canonicalKey": "ai api documentation",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
-      "/AIApiDocumentation"
+      "/AIApiDocumentation",
+      "/ai-features/api-documentation/:id"
     ],
     "sourceProjects": [
       "AIKnowledgeBaseWikiGenerator"
@@ -16,6 +18,13 @@
       "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/AIApiDocumentation.js:1",
+        "route": "/ai-features/api-documentation/:id",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
       {
         "kind": "page",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
@@ -30,10 +39,12 @@
     "canonicalKey": "ai article suggester",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
-      "/AIArticleSuggester"
+      "/AIArticleSuggester",
+      "/ai-features/article-suggester/:id"
     ],
     "sourceProjects": [
       "AIKnowledgeBaseWikiGenerator"
@@ -42,6 +53,13 @@
       "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/AIArticleSuggester.js:1",
+        "route": "/ai-features/article-suggester/:id",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
       {
         "kind": "page",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
@@ -104,6 +122,40 @@
     ]
   },
   {
+    "name": "AI New Tools",
+    "canonicalKey": "ai",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "page"
+    ],
+    "routes": [
+      "/ai-new-tools"
+    ],
+    "sourceProjects": [
+      "AIDevOpsInfrastructure"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDevOpsInfrastructure",
+        "path": "client/src/pages/AINewToolsPage.js:1",
+        "route": "/ai-new-tools",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIDevOpsInfrastructure",
+        "path": "client/src/App.js:214",
+        "route": "/ai-new-tools",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      }
+    ]
+  },
+  {
     "name": "AI Outdated Content",
     "canonicalKey": "ai content outdated",
     "aliases": [],
@@ -130,14 +182,14 @@
     ]
   },
   {
-    "name": "AI Search Optimizer",
-    "canonicalKey": "ai optimizer search",
+    "name": "AI Outdated Content Detector",
+    "canonicalKey": "ai content detector outdated",
     "aliases": [],
     "kinds": [
-      "page"
+      "ai-page"
     ],
     "routes": [
-      "/AISearchOptimizer"
+      "/ai-features/outdated-content/:id"
     ],
     "sourceProjects": [
       "AIKnowledgeBaseWikiGenerator"
@@ -146,6 +198,41 @@
       "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/AIOutdatedContent.js:1",
+        "route": "/ai-features/outdated-content/:id",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      }
+    ]
+  },
+  {
+    "name": "AI Search Optimizer",
+    "canonicalKey": "ai optimizer search",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "page"
+    ],
+    "routes": [
+      "/AISearchOptimizer",
+      "/ai-features/search-optimizer/:id"
+    ],
+    "sourceProjects": [
+      "AIKnowledgeBaseWikiGenerator"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/AISearchOptimizer.js:1",
+        "route": "/ai-features/search-optimizer/:id",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
       {
         "kind": "page",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
@@ -160,10 +247,12 @@
     "canonicalKey": "ai engine translation",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
-      "/AITranslationEngine"
+      "/AITranslationEngine",
+      "/ai-features/translation-engine/:id"
     ],
     "sourceProjects": [
       "AIKnowledgeBaseWikiGenerator"
@@ -172,6 +261,13 @@
       "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/AITranslationEngine.js:1",
+        "route": "/ai-features/translation-engine/:id",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
       {
         "kind": "page",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
@@ -720,6 +816,41 @@
         "sourceProject": "AIDevOpsInfrastructure",
         "path": "server/routes/iac.js:10",
         "route": " + body.module_path : ",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      }
+    ]
+  },
+  {
+    "name": "Bulk",
+    "canonicalKey": "bulk",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/ai-features/faq-generator/:id?tool=bulk",
+      "/ai/faqs/bulk"
+    ],
+    "sourceProjects": [
+      "AIKnowledgeBaseWikiGenerator"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/AIFaqGenerator.js:1",
+        "route": "/ai-features/faq-generator/:id?tool=bulk",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:217",
+        "route": "/ai/faqs/bulk",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -1520,6 +1651,42 @@
     ]
   },
   {
+    "name": "Detect Anomalies",
+    "canonicalKey": "anomaly detect",
+    "aliases": [
+      "Anomaly Detect"
+    ],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/anomaly-detect",
+      "/detect-anomalies"
+    ],
+    "sourceProjects": [
+      "AIDevOpsInfrastructure"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIDevOpsInfrastructure",
+        "path": "server/routes/anomalyDetect.js:58",
+        "route": "/anomaly-detect",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDevOpsInfrastructure",
+        "path": "server/routes/aiNew.js:410",
+        "route": "/detect-anomalies",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      }
+    ]
+  },
+  {
     "name": "Diff Soap Summary",
     "canonicalKey": "diff soap summary",
     "aliases": [],
@@ -1753,10 +1920,12 @@
     "canonicalKey": "check duplicate",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
-      "/ai/duplicate-check"
+      "/ai/duplicate-check",
+      "/articles/:id/edit?tool=duplicate-check"
     ],
     "sourceProjects": [
       "AIKnowledgeBaseWikiGenerator"
@@ -1765,6 +1934,13 @@
       "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/ArticleEditor.js:1",
+        "route": "/articles/:id/edit?tool=duplicate-check",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
@@ -2050,9 +2226,11 @@
     "canonicalKey": "faqs",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-features/faq-generator/:id?tool=faqs",
       "/ai/faqs"
     ],
     "sourceProjects": [
@@ -2062,6 +2240,13 @@
       "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/AIFaqGenerator.js:1",
+        "route": "/ai-features/faq-generator/:id?tool=faqs",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
       {
         "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
@@ -2977,6 +3162,49 @@
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
         "path": "frontend/src/pages/GapSlackTeams.jsx",
         "route": "/GapSlackTeams",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      }
+    ]
+  },
+  {
+    "name": "Generate",
+    "canonicalKey": "generate",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/ai/generate",
+      "/articles/:id/edit?tool=generate"
+    ],
+    "sourceProjects": [
+      "AIDevOpsInfrastructure",
+      "AIKnowledgeBaseWikiGenerator"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIDevOpsInfrastructure",
+        "path": "server/routes/routeFactory.js:109",
+        "route": "/ai/generate",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/ArticleEditor.js:1",
+        "route": "/articles/:id/edit?tool=generate",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:169",
+        "route": "/ai/generate",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]
@@ -5201,52 +5429,29 @@
     "canonicalKey": "summarize",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/:id/summarize",
       "/ai/summarize",
       "/api/notes/[id]/ai/summarize",
-      "/summarize"
+      "/articles/:id/edit?tool=summarize"
     ],
     "sourceProjects": [
-      "AIAppointmentSchedulerwithNLP",
-      "AIBrowserExtensionPlatform",
-      "AIDigitalTwinPlatform",
-      "AIEmailTriageResponseAgent",
       "AIKnowledgeBaseWikiGenerator",
-      "AiDataAnalyst",
-      "aIDocumentationAssistant",
-      "ai-operating-system-for-companies",
-      "document_management",
-      "makepdf"
+      "aIDocumentationAssistant"
     ],
     "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/browser-extension-platform",
-      "ai-ml-platforms-dev-tools/code-interpreter",
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure",
-      "ai-ml-platforms-dev-tools/meeting-agent",
-      "ai-ml-platforms-dev-tools/pdfgenius-merged",
-      "ai-ml-platforms-dev-tools/product-management-copilot",
-      "ai-ml-platforms-dev-tools/rag-platform",
-      "ai-ml-platforms-dev-tools/software-for-agents-merged",
-      "ai-ml-platforms-dev-tools/synthetic-data-generator"
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
     ],
     "evidence": [
       {
-        "kind": "api",
-        "sourceProject": "AIBrowserExtensionPlatform",
-        "path": "backend/routes/ai.js:338",
-        "route": "/summarize",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "ai-operating-system-for-companies",
-        "path": "backend/routes/gap-nonai-transcripts.js:108",
-        "route": "/:id/summarize",
-        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+        "kind": "ai-page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/ArticleEditor.js:1",
+        "route": "/articles/:id/edit?tool=summarize",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
         "kind": "api",
@@ -5261,55 +5466,6 @@
         "path": "src/pages/api/notes/[id]/ai/summarize.ts",
         "route": "/api/notes/[id]/ai/summarize",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIEmailTriageResponseAgent",
-        "path": "backend/src/routes/emails.js:371",
-        "route": "/:id/summarize",
-        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAppointmentSchedulerwithNLP",
-        "path": "backend/src/routes/aiExtras.js:32",
-        "route": "/summarize",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAppointmentSchedulerwithNLP",
-        "path": "backend/src/routes/aiExtras.js:33",
-        "route": "/summarize",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "document_management",
-        "path": "backend/src/routes/documents.ts:1301",
-        "route": "/:id/summarize",
-        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "makepdf",
-        "path": "makepdf/web/routes/summarize.py:59",
-        "route": "/summarize",
-        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDigitalTwinPlatform",
-        "path": "server/routes/summarizer.js:9",
-        "route": "/summarize",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AiDataAnalyst",
-        "path": "backend/src/routes/api.js:1252",
-        "route": "/ai/summarize",
-        "originApp": "ai-ml-platforms-dev-tools/synthetic-data-generator"
       }
     ]
   },
@@ -5563,6 +5719,41 @@
         "sourceProject": "aIDocumentationAssistant",
         "path": "src/pages/api/recordings/[id]/transcribe.ts",
         "route": "/api/recordings/[id]/transcribe",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      }
+    ]
+  },
+  {
+    "name": "Translate",
+    "canonicalKey": "translate",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/ai/translate",
+      "/articles/:id"
+    ],
+    "sourceProjects": [
+      "AIKnowledgeBaseWikiGenerator"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/ArticleDetail.js:1",
+        "route": "/articles/:id",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:176",
+        "route": "/ai/translate",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       }
     ]

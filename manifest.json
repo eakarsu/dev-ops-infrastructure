@@ -11,12 +11,12 @@
     "aIDocumentationAssistant",
     "integrator"
   ],
-  "featureCount": 145,
-  "candidateFeatureCount": 250,
-  "eliminatedSimilarFeatures": 105,
-  "evidenceCount": 438,
-  "aiPageCount": 0,
-  "sourceAIPageCount": 0,
+  "featureCount": 151,
+  "candidateFeatureCount": 251,
+  "eliminatedSimilarFeatures": 100,
+  "evidenceCount": 448,
+  "aiPageCount": 12,
+  "sourceAIPageCount": 12,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
   "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
   "database": "database.sqlite",
@@ -25,6 +25,6 @@
     "seededTables": 0,
     "seededRows": 0
   },
-  "visibleFeatureCount": 105,
-  "featureVisibilityMode": "source-backed-fallback"
+  "visibleFeatureCount": 12,
+  "featureVisibilityMode": "seeded-or-ai"
 }
